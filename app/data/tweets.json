@@ -1,0 +1,68 @@
+{
+  "karpathy": [
+    {
+      "id": "k_latest_1",
+      "author": {
+        "name": "Andrej Karpathy",
+        "handle": "@karpathy",
+        "avatar": "https://pbs.twimg.com/profile_images/1314352136063463424/yW5eWf6a_400x400.jpg"
+      },
+      "text": "The term 'agentic engineering' is starting to stick. It describes the phase where AI agents autonomously generate and refine code, with humans acting as orchestrators. 2026 will be the year this becomes the default.",
+      "timestamp": "Feb 9",
+      "stats": { "replies": 340, "retweets": 1200, "likes": 8500 },
+      "isRead": false
+    },
+    {
+      "id": "k_latest_2",
+      "author": {
+        "name": "Andrej Karpathy",
+        "handle": "@karpathy",
+        "avatar": "https://pbs.twimg.com/profile_images/1314352136063463424/yW5eWf6a_400x400.jpg"
+      },
+      "text": "Vibe coding was just the beginning. Now we are moving into a world where programmers are supervisors 99% of the time. The skill set is shifting rapidly.",
+      "timestamp": "Feb 8",
+      "stats": { "replies": 210, "retweets": 890, "likes": 6200 },
+      "isRead": true
+    }
+  ],
+  "elon": [
+    {
+      "id": "e_latest_1",
+      "author": {
+        "name": "Elon Musk",
+        "handle": "@elonmusk",
+        "avatar": "https://pbs.twimg.com/profile_images/2008546467615580160/57KcqsTA_normal.jpg"
+      },
+      "text": "Crypto trading tools coming to X in the next couple of weeks. Smart Cashtags will show live pricing for crypto and stocks. The everything app is getting closer.",
+      "timestamp": "Feb 14",
+      "stats": { "replies": 8500, "retweets": 15000, "likes": 120000 },
+      "isRead": false
+    },
+    {
+      "id": "e_latest_2",
+      "author": {
+        "name": "Elon Musk",
+        "handle": "@elonmusk",
+        "avatar": "https://pbs.twimg.com/profile_images/2008546467615580160/57KcqsTA_normal.jpg"
+      },
+      "text": "Grok 3.0 will understand physics natively. Real-world simulation is the next frontier.",
+      "timestamp": "Feb 12",
+      "stats": { "replies": 5200, "retweets": 9800, "likes": 95000 },
+      "isRead": false
+    }
+  ],
+  "greg": [
+    {
+      "id": "g_latest_1",
+      "author": {
+        "name": "Greg Isenberg",
+        "handle": "@gregisenberg",
+        "avatar": "https://pbs.twimg.com/profile_images/1597621980848979971/a5gJvWvC_400x400.jpg"
+      },
+      "text": "New app idea: 'Rent a Human'. AI agents rent humans to perform physical tasks. Humans get paid in stablecoins instantly. The gig economy is about to get weird.",
+      "timestamp": "Feb 3",
+      "stats": { "replies": 180, "retweets": 450, "likes": 2100 },
+      "isRead": false
+    }
+  ]
+}
